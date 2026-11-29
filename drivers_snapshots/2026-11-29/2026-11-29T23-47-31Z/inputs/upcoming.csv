@@ -1,0 +1,6 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_12_NE_LAC",2026,12,"2026-11-29","16:05","NE","LAC","Drake Maye","DJ Uiagalelei",-3,-12.3207813880989,0.133227089764239
+"full_qb_ridge","2026_12_WAS_ARI",2026,12,"2026-11-29","16:25","WAS","ARI","Jayden Daniels","Josh Johnson",-6,0.15051887739696,0.508022260972799
+"full_qb_ridge","2026_12_SEA_SF",2026,12,"2026-11-29","16:25","SEA","SF","Sam Darnold","Mac Jones",-1.5,-1.83396360733802,0.396503889647652
+"full_qb_ridge","2026_12_LV_CLE",2026,12,"2026-11-29","20:20","LV","CLE","Fernando Mendoza","Deshaun Watson",6,6.15286122920842,0.70324408865039
+"full_qb_ridge","2026_12_CAR_TB",2026,12,"2026-11-30","20:15","CAR","TB","Bryce Young","Baker Mayfield",3,1.80076455567804,0.543090138657347
