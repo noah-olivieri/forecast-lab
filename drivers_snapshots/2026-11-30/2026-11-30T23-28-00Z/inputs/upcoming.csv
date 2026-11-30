@@ -1,0 +1,2 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_12_CAR_TB",2026,12,"2026-11-30","20:15","CAR","TB","Bryce Young","Baker Mayfield",3.5,1.80076455567804,0.543090138657347

@@ -1,0 +1,2 @@
+"game_id","season","week","pass_off_diff","rush_off_diff","pass_def_diff","rush_def_diff","home","rest_diff","home_off_bye","away_off_bye","home_short_week","away_short_week","away_travel_miles","tz_crossed","div_game","primetime","home_qb_changed","away_qb_changed","home_qb_backup","away_qb_backup","dome","temp","wind","turf","qb_adj_diff","weather_imputed"
+"2026_12_CAR_TB",2026,12,-0.158418129100258,-0.000182975663126493,0.167807322480698,0.0353053383756964,1,0,0,0,0,0,510.229010745053,0,1,1,0,0,0,0,0,86,4,0,0.0270867724196181,1
