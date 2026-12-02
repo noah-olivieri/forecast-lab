@@ -1,0 +1,2 @@
+game_id,home_team,away_team,home_score,away_score,y,source,fetched_at_utc
+2026_12_CAR_TB,TB,CAR,20,38,0,nflverse schedules (nflreadpy 0.1.5),2026-12-02T13:14:18Z
