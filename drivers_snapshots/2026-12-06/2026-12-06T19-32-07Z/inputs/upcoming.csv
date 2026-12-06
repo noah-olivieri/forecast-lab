@@ -1,0 +1,14 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_13_DET_ATL",2026,13,"2026-12-06","13:00","DET","ATL","Jared Goff","Michael Penix Jr.",-6.5,-1.92382674922051,0.449742879464335
+"full_qb_ridge","2026_13_JAX_CHI",2026,13,"2026-12-06","13:00","JAX","CHI","Trevor Lawrence","Caleb Williams",3,1.61311028808835,0.524679972961566
+"full_qb_ridge","2026_13_CIN_CLE",2026,13,"2026-12-06","13:00","CIN","CLE","Joe Burrow","Shedeur Sanders",-7,-7.22067882339538,0.254884957312001
+"full_qb_ridge","2026_13_GB_NO",2026,13,"2026-12-06","13:00","GB","NO","Jordan Love","Spencer Rattler",-6.5,-5.69501795776369,0.305182062855849
+"full_qb_ridge","2026_13_SF_NYG",2026,13,"2026-12-06","13:00","SF","NYG","Brock Purdy","J.J. McCarthy",-7,-5.64440167957046,0.331668410432994
+"full_qb_ridge","2026_13_LAC_TB",2026,13,"2026-12-06","13:00","LAC","TB","Justin Herbert","Baker Mayfield",6,5.75443832856643,0.705426938031482
+"full_qb_ridge","2026_13_WAS_TEN",2026,13,"2026-12-06","13:00","WAS","TEN","Jayden Daniels","Cam Ward",-3.5,-2.50315631642627,0.431646873557355
+"full_qb_ridge","2026_13_PHI_ARI",2026,13,"2026-12-06","16:05","PHI","ARI","Joe Milton III","Kedon Slovis",-3.5,-2.77239784570929,0.419879906372872
+"full_qb_ridge","2026_13_MIA_DEN",2026,13,"2026-12-06","16:05","MIA","DEN","Kyle McCord","Bo Nix",16.5,11.5137972064748,0.819087791813657
+"full_qb_ridge","2026_13_CAR_MIN",2026,13,"2026-12-06","16:25","CAR","MIN","Bryce Young","Kirk Cousins",6.5,1.1327863990867,0.511428389884112
+"full_qb_ridge","2026_13_BUF_NE",2026,13,"2026-12-06","16:25","BUF","NE","Josh Allen","Tommy DeVito",-8.5,-7.17794962156262,0.297157700376585
+"full_qb_ridge","2026_13_HOU_PIT",2026,13,"2026-12-06","20:20","HOU","PIT","C.J. Stroud","Mason Rudolph",-2.5,2.01358948360345,0.527354011872186
+"full_qb_ridge","2026_13_DAL_SEA",2026,13,"2026-12-07","20:15","DAL","SEA","Dak Prescott","Sam Darnold",7,5.31028519487528,0.694557961479391
