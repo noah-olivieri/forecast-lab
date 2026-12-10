@@ -1,0 +1,16 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_14_MIN_NE",2026,14,"2026-12-10","20:15","MIN","NE","Kirk Cousins","Tommy DeVito",-5.5,-2.11739679324086,0.476640453610522
+"full_qb_ridge","2026_14_TB_BAL",2026,14,"2026-12-13","13:00","TB","BAL","Baker Mayfield","Jacoby Brissett",2.5,0.207545492293338,0.538372644888278
+"full_qb_ridge","2026_14_NO_CAR",2026,14,"2026-12-13","13:00","NO","CAR","Spencer Rattler","Bryce Young",5.5,6.99583273484995,0.716483563210677
+"full_qb_ridge","2026_14_KC_CIN",2026,14,"2026-12-13","13:00","KC","CIN","Patrick Mahomes","Joe Burrow",-2.5,-0.830490376751788,0.515653569621986
+"full_qb_ridge","2026_14_ATL_CLE",2026,14,"2026-12-13","13:00","ATL","CLE","Andy Dalton","Shedeur Sanders",3,4.37703685301043,0.644162805299603
+"full_qb_ridge","2026_14_TEN_DET",2026,14,"2026-12-13","13:00","TEN","DET","Cam Ward","Jared Goff",9.5,9.99668746670069,0.788920652740865
+"full_qb_ridge","2026_14_CHI_MIA",2026,14,"2026-12-13","13:00","CHI","MIA","Caleb Williams","Kyle McCord",-15.5,-9.44506416218229,0.227030601618324
+"full_qb_ridge","2026_14_DEN_NYJ",2026,14,"2026-12-13","13:00","DEN","NYJ","Bo Nix","Geno Smith",-3,-0.408235480836227,0.53401699744778
+"full_qb_ridge","2026_14_IND_PHI",2026,14,"2026-12-13","13:00","IND","PHI","Anthony Richardson","Joe Milton III",3,2.08975195529083,0.548404365927843
+"full_qb_ridge","2026_14_HOU_WAS",2026,14,"2026-12-13","13:00","HOU","WAS","C.J. Stroud","Jayden Daniels",-3,0.0748898033323193,0.482018806515908
+"full_qb_ridge","2026_14_LAC_LV",2026,14,"2026-12-13","16:05","LAC","LV","Justin Herbert","Fernando Mendoza",3,0.804063747975855,0.542364638037179
+"full_qb_ridge","2026_14_NYG_SEA",2026,14,"2026-12-13","16:25","NYG","SEA","J.J. McCarthy","Sam Darnold",7.5,6.15736295102676,0.722757520831247
+"full_qb_ridge","2026_14_LA_SF",2026,14,"2026-12-13","16:25","LA","SF","Matthew Stafford","Brock Purdy",5.5,4.22369080983941,0.66473176698165
+"full_qb_ridge","2026_14_BUF_GB",2026,14,"2026-12-13","20:20","BUF","GB","Josh Allen","Jordan Love",-2.5,0.612181718545574,0.532709397258067
+"full_qb_ridge","2026_14_PIT_JAX",2026,14,"2026-12-14","20:15","PIT","JAX","Mason Rudolph","Trevor Lawrence",6.5,5.65461066067409,0.673136757969925
