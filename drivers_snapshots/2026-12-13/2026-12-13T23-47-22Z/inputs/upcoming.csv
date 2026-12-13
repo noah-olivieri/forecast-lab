@@ -1,0 +1,6 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_14_LAC_LV",2026,14,"2026-12-13","16:05","LAC","LV","Justin Herbert","Fernando Mendoza",3,0.804063747975855,0.542364638037179
+"full_qb_ridge","2026_14_NYG_SEA",2026,14,"2026-12-13","16:25","NYG","SEA","J.J. McCarthy","Sam Darnold",9.5,6.15736295102676,0.722757520831247
+"full_qb_ridge","2026_14_LA_SF",2026,14,"2026-12-13","16:25","LA","SF","Matthew Stafford","Brock Purdy",4.5,4.22369080983941,0.66473176698165
+"full_qb_ridge","2026_14_BUF_GB",2026,14,"2026-12-13","20:20","BUF","GB","Josh Allen","Jordan Love",-2.5,0.612181718545574,0.532709397258067
+"full_qb_ridge","2026_14_PIT_JAX",2026,14,"2026-12-14","20:15","PIT","JAX","Mason Rudolph","Trevor Lawrence",6.5,5.65461066067409,0.673136757969925
