@@ -1,0 +1,2 @@
+game_id,home_team,away_team,home_score,away_score,y,source,fetched_at_utc
+2026_14_TB_BAL,BAL,TB,32,33,0,nflverse schedules (nflreadpy 0.1.5),2026-12-14T05:51:38Z
