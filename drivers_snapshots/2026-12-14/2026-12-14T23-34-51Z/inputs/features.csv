@@ -1,0 +1,2 @@
+"game_id","season","week","pass_off_diff","rush_off_diff","pass_def_diff","rush_def_diff","home","rest_diff","home_off_bye","away_off_bye","home_short_week","away_short_week","away_travel_miles","tz_crossed","div_game","primetime","home_qb_changed","away_qb_changed","home_qb_backup","away_qb_backup","dome","temp","wind","turf","qb_adj_diff","weather_imputed"
+"2026_14_PIT_JAX",2026,14,0.122516262445788,-0.00741403338176488,0.0465412146411558,0.0174816537962685,1,0,0,0,0,0,705.808289393787,0,0,1,0,0,0,1,0,84.5,5,0,-0.0757907730301293,1
