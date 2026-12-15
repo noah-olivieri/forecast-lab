@@ -1368,6 +1368,18 @@
   "kickoff_utc": "2026-12-26T01:15:00Z"
  },
  {
+  "game_id": "2026_16_CIN_IND",
+  "away": "CIN",
+  "home": "IND",
+  "kickoff_utc": "2026-12-26T21:30:00Z"
+ },
+ {
+  "game_id": "2026_16_WAS_MIN",
+  "away": "WAS",
+  "home": "MIN",
+  "kickoff_utc": "2026-12-27T01:00:00Z"
+ },
+ {
   "game_id": "2026_16_ARI_NO",
   "away": "ARI",
   "home": "NO",
@@ -1377,12 +1389,6 @@
   "game_id": "2026_16_CAR_PIT",
   "away": "CAR",
   "home": "PIT",
-  "kickoff_utc": "2026-12-27T18:00:00Z"
- },
- {
-  "game_id": "2026_16_CIN_IND",
-  "away": "CIN",
-  "home": "IND",
   "kickoff_utc": "2026-12-27T18:00:00Z"
  },
  {
@@ -1407,12 +1413,6 @@
   "game_id": "2026_16_TB_ATL",
   "away": "TB",
   "home": "ATL",
-  "kickoff_utc": "2026-12-27T18:00:00Z"
- },
- {
-  "game_id": "2026_16_WAS_MIN",
-  "away": "WAS",
-  "home": "MIN",
   "kickoff_utc": "2026-12-27T18:00:00Z"
  },
  {
