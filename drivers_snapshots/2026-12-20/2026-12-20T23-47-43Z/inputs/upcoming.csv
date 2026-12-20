@@ -1,0 +1,6 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_15_NYJ_ARI",2026,15,"2026-12-20","16:05","NYJ","ARI","Geno Smith","Kedon Slovis",-4.5,-2.38090228766013,0.446654780065383
+"full_qb_ridge","2026_15_DAL_LA",2026,15,"2026-12-20","16:25","DAL","LA","Dak Prescott","Matthew Stafford",4.5,4.29545982998016,0.600185402216221
+"full_qb_ridge","2026_15_DEN_LV",2026,15,"2026-12-20","16:25","DEN","LV","Bo Nix","Fernando Mendoza",-6.5,-4.75753436463449,0.338539834341431
+"full_qb_ridge","2026_15_DET_MIN",2026,15,"2026-12-20","20:20","DET","MIN","Jared Goff","Carson Wentz",3.5,-3.0327631316471,0.335903862819505
+"full_qb_ridge","2026_15_NE_KC",2026,15,"2026-12-21","20:15","NE","KC","Tommy DeVito","Patrick Mahomes",10.5,10.2918492943188,0.804693365359057
