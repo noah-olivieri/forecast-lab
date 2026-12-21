@@ -1,0 +1,2 @@
+"game_id","season","week","pass_off_diff","rush_off_diff","pass_def_diff","rush_def_diff","home","rest_diff","home_off_bye","away_off_bye","home_short_week","away_short_week","away_travel_miles","tz_crossed","div_game","primetime","home_qb_changed","away_qb_changed","home_qb_backup","away_qb_backup","dome","temp","wind","turf","qb_adj_diff","weather_imputed"
+"2026_15_NE_KC",2026,15,0.0671685066269974,0.0436559874831537,0.0942966658457369,-0.0135544567679403,1,-3,0,0,0,0,1232.70476680395,1,0,1,0,0,0,1,0,81,11.5,0,0.212879671109613,1
