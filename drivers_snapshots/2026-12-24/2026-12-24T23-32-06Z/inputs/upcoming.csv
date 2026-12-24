@@ -1,0 +1,17 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_16_HOU_PHI",2026,16,"2026-12-24","20:15","HOU","PHI","C.J. Stroud","Joe Milton III",-6.5,-3.04012989365867,0.417674187106896
+"full_qb_ridge","2026_16_GB_CHI",2026,16,"2026-12-25","13:00","GB","CHI","Jordan Love","Caleb Williams",3,-0.160633287903144,0.617322819631425
+"full_qb_ridge","2026_16_BUF_DEN",2026,16,"2026-12-25","16:30","BUF","DEN","Josh Allen","Bo Nix",-3,-0.761022989386797,0.393946305896604
+"full_qb_ridge","2026_16_LA_SEA",2026,16,"2026-12-25","20:15","LA","SEA","Matthew Stafford","Sam Darnold",3.5,1.27571383197248,0.682219083979481
+"full_qb_ridge","2026_16_CIN_IND",2026,16,"2026-12-26","16:30","CIN","IND","Joe Burrow","Anthony Richardson",-7.5,-2.19561522233312,0.415495535648533
+"full_qb_ridge","2026_16_WAS_MIN",2026,16,"2026-12-26","20:00","WAS","MIN","Jayden Daniels","Kirk Cousins",7,5.01172727961859,0.6379221104016
+"full_qb_ridge","2026_16_TB_ATL",2026,16,"2026-12-27","13:00","TB","ATL","Baker Mayfield","Daniel Jones",-3,-1.41025644014606,0.460086316620967
+"full_qb_ridge","2026_16_CLE_BAL",2026,16,"2026-12-27","13:00","CLE","BAL","Shedeur Sanders","Jacoby Brissett",3,1.79620144244177,0.56114940954689
+"full_qb_ridge","2026_16_LAC_MIA",2026,16,"2026-12-27","13:00","LAC","MIA","Justin Herbert","Kyle McCord",-4.5,-1.28392902770467,0.493545240316312
+"full_qb_ridge","2026_16_ARI_NO",2026,16,"2026-12-27","13:00","ARI","NO","Kedon Slovis","Spencer Rattler",6.5,3.7356565934004,0.603180393593048
+"full_qb_ridge","2026_16_NE_NYJ",2026,16,"2026-12-27","13:00","NE","NYJ","Tommy DeVito","Geno Smith",3,3.93579513945772,0.62938607818288
+"full_qb_ridge","2026_16_CAR_PIT",2026,16,"2026-12-27","13:00","CAR","PIT","Bryce Young","Will Howard",-3,-5.41569156152739,0.309326304056492
+"full_qb_ridge","2026_16_TEN_LV",2026,16,"2026-12-27","16:05","TEN","LV","Cam Ward","Fernando Mendoza",3,0.559483205875768,0.509110117882327
+"full_qb_ridge","2026_16_SF_KC",2026,16,"2026-12-27","16:25","SF","KC","Brock Purdy","Patrick Mahomes",-3,-3.92850102552181,0.396041583629439
+"full_qb_ridge","2026_16_JAX_DAL",2026,16,"2026-12-27","20:20","JAX","DAL","Trevor Lawrence","Dak Prescott",-3.5,0.655851728654197,0.524299280843172
+"full_qb_ridge","2026_16_NYG_DET",2026,16,"2026-12-28","20:15","NYG","DET","J.J. McCarthy","Jared Goff",6,6.22026111401565,0.675747200534755
