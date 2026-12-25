@@ -1446,27 +1446,27 @@
   "kickoff_utc": "2027-01-01T01:15:00Z"
  },
  {
+  "game_id": "2026_17_WAS_JAX",
+  "away": "WAS",
+  "home": "JAX",
+  "kickoff_utc": "2027-01-02T21:30:00Z"
+ },
+ {
+  "game_id": "2026_17_KC_LAC",
+  "away": "KC",
+  "home": "LAC",
+  "kickoff_utc": "2027-01-03T01:00:00Z"
+ },
+ {
   "game_id": "2026_17_BUF_MIA",
   "away": "BUF",
   "home": "MIA",
   "kickoff_utc": "2027-01-03T18:00:00Z"
  },
  {
-  "game_id": "2026_17_DEN_NE",
-  "away": "DEN",
-  "home": "NE",
-  "kickoff_utc": "2027-01-03T18:00:00Z"
- },
- {
   "game_id": "2026_17_IND_CLE",
   "away": "IND",
   "home": "CLE",
-  "kickoff_utc": "2027-01-03T18:00:00Z"
- },
- {
-  "game_id": "2026_17_KC_LAC",
-  "away": "KC",
-  "home": "LAC",
   "kickoff_utc": "2027-01-03T18:00:00Z"
  },
  {
@@ -1506,12 +1506,6 @@
   "kickoff_utc": "2027-01-03T18:00:00Z"
  },
  {
-  "game_id": "2026_17_WAS_JAX",
-  "away": "WAS",
-  "home": "JAX",
-  "kickoff_utc": "2027-01-03T18:00:00Z"
- },
- {
   "game_id": "2026_17_LV_ARI",
   "away": "LV",
   "home": "ARI",
@@ -1527,6 +1521,12 @@
   "game_id": "2026_17_PHI_SF",
   "away": "PHI",
   "home": "SF",
+  "kickoff_utc": "2027-01-03T21:25:00Z"
+ },
+ {
+  "game_id": "2026_17_DEN_NE",
+  "away": "DEN",
+  "home": "NE",
   "kickoff_utc": "2027-01-04T01:20:00Z"
  },
  {
