@@ -1,0 +1,32 @@
+{
+ "capture_errors": {
+  "kalshi": [],
+  "polymarket_us": []
+ },
+ "created_ts": "2026-12-26T19:50:01Z",
+ "forecast_lab_sha": "2f231f8d3b1a09b3b961598e7d265a317723eafb",
+ "kickoff_disagreements": [],
+ "mode": "full",
+ "n_excluded": 11,
+ "n_games": 1,
+ "nfl_drivers_sha": "78785d22614da29519aac70ebd05cabd993ce07c",
+ "purpose": "main",
+ "r_packages": {
+  "dplyr": "1.1.4",
+  "glmnet": "5.1",
+  "jsonlite": "2.0.0",
+  "nflreadr": "1.5.1"
+ },
+ "r_version": "R version 4.5.2 (2025-10-31)",
+ "results_created": "2026-12-26T19:49:54Z",
+ "schedule_downloaded": "2026-12-26T19:31:32Z",
+ "sha256": {
+  "pbp_2026.rds": "2bb26699f324359d80313b4115761d5b66d5a4209ab3a201abbe90c56bb00088",
+  "renv.lock": "345421d3b2137c5197ac9707a72a3bbe3374166e8542ecb18d51440b762f79ea",
+  "results.rds": "4eb1966522b16b38cbcc729f5bdc7411f1c0dc5fcc1c65a599576277654b801e",
+  "schedules_2026.rds": "a6007237d99e46c0fd05e399feeb7735915438b2057f0461d06005918ed7ec02"
+ },
+ "slot": "2026-12-26T21:30Z",
+ "timing": "t3",
+ "upcoming_dropped": 0
+}
