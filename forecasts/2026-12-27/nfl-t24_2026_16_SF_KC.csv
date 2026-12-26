@@ -1,0 +1,4 @@
+model,model_version,git_sha,venue,market_ticker,game_id,yes_team,prices_flipped,as_of_ts,p_yes,created_ts,kickoff_ts,market_yes_bid,market_yes_ask,snapshot_ts,horizon,run_id,run_attempt,inputs_stale
+elo,elo-538-default-v0,f93b2ddb44829f6128e9cbf60ebb16e955a93881,kalshi,KXNFLGAME-26DEC27SFKC-KC,2026_16_SF_KC,KC,False,2026-12-26T21:30:37Z,0.38630501526784106,2026-12-26T21:30:54Z,2026-12-27T21:25:00Z,0.41,0.42,2026-12-26T21:30:37Z,t24,52011441666,1,False
+home_rate,home-rate-v0,f93b2ddb44829f6128e9cbf60ebb16e955a93881,kalshi,KXNFLGAME-26DEC27SFKC-KC,2026_16_SF_KC,KC,False,2026-12-26T21:30:37Z,0.5632087358252835,2026-12-26T21:30:54Z,2026-12-27T21:25:00Z,0.41,0.42,2026-12-26T21:30:37Z,t24,52011441666,1,False
+market_mid,market-mid-v0,f93b2ddb44829f6128e9cbf60ebb16e955a93881,kalshi,KXNFLGAME-26DEC27SFKC-KC,2026_16_SF_KC,KC,False,2026-12-26T21:30:37Z,0.415,2026-12-26T21:30:54Z,2026-12-27T21:25:00Z,0.41,0.42,2026-12-26T21:30:37Z,t24,52011441666,1,False
