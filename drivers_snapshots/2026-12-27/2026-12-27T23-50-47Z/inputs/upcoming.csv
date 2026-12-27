@@ -1,0 +1,5 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_16_TEN_LV",2026,16,"2026-12-27","16:05","TEN","LV","Cam Ward","Fernando Mendoza",2.5,0.559483205875768,0.509110117882327
+"full_qb_ridge","2026_16_SF_KC",2026,16,"2026-12-27","16:25","SF","KC","Brock Purdy","Patrick Mahomes",-1.5,-3.9285010255218,0.396041583629439
+"full_qb_ridge","2026_16_JAX_DAL",2026,16,"2026-12-27","20:20","JAX","DAL","Trevor Lawrence","Dak Prescott",-3,0.655851728654201,0.524299280843172
+"full_qb_ridge","2026_16_NYG_DET",2026,16,"2026-12-28","20:15","NYG","DET","J.J. McCarthy","Jared Goff",6,6.22026111401565,0.675747200534755
