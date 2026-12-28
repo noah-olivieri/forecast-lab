@@ -1,0 +1,2 @@
+"game_id","season","week","pass_off_diff","rush_off_diff","pass_def_diff","rush_def_diff","home","rest_diff","home_off_bye","away_off_bye","home_short_week","away_short_week","away_travel_miles","tz_crossed","div_game","primetime","home_qb_changed","away_qb_changed","home_qb_backup","away_qb_backup","dome","temp","wind","turf","qb_adj_diff","weather_imputed"
+"2026_16_NYG_DET",2026,16,0.115633727153464,0.0282509223007372,-0.0137902588392045,0.0260598649200678,1,0,0,0,0,0,475.798877337528,0,0,1,0,0,0,0,1,70,0,1,-0.026755841668426,1

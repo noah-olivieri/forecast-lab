@@ -1,0 +1,35 @@
+{
+ "capture_errors": {
+  "kalshi": [],
+  "polymarket_us": [
+   "polymarket_us/nfl: HTTPStatusError: Client error '403 Forbidden' for url 'https://gateway.polymarket.us/v2/leagues/nfl/events?limit=100&offset=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "polymarket_us/econ: HTTPStatusError: Client error '403 Forbidden' for url 'https://gateway.polymarket.us/v1/events?categories=macro&active=true&closed=false&limit=100&offset=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+  ]
+ },
+ "created_ts": "2026-12-28T23:27:11Z",
+ "forecast_lab_sha": "a52bb57956dfb887bf90667982ce7e6dab2699e8",
+ "kickoff_disagreements": [],
+ "mode": "full",
+ "n_excluded": 0,
+ "n_games": 1,
+ "nfl_drivers_sha": "78785d22614da29519aac70ebd05cabd993ce07c",
+ "purpose": "main",
+ "r_packages": {
+  "dplyr": "1.1.4",
+  "glmnet": "5.1",
+  "jsonlite": "2.0.0",
+  "nflreadr": "1.5.1"
+ },
+ "r_version": "R version 4.5.2 (2025-10-31)",
+ "results_created": "2026-12-28T23:27:05Z",
+ "schedule_downloaded": "2026-12-28T23:16:14Z",
+ "sha256": {
+  "pbp_2026.rds": "89cdbdb5ca81ba7b9092a4578086461e30f9ad8b72d8c57f1891534c89e55ebb",
+  "renv.lock": "345421d3b2137c5197ac9707a72a3bbe3374166e8542ecb18d51440b762f79ea",
+  "results.rds": "cc034d18420c7694569b2f20ee74f303f027d0404c24858589e3b28d593692d7",
+  "schedules_2026.rds": "6b1fc1b0819c344fb00e758925f96c42b823d6337fe3d7dc4e338bcee232cc8d"
+ },
+ "slot": "2026-12-29T01:15Z",
+ "timing": "t3",
+ "upcoming_dropped": 0
+}
