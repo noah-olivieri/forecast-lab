@@ -1,0 +1,17 @@
+"model","game_id","season","week","gameday","gametime","away_team","home_team","away_qb_name","home_qb_name","spread","pred_margin","pred_win"
+"full_qb_ridge","2026_17_BAL_CIN",2026,17,"2026-12-31","20:15","BAL","CIN","Jacoby Brissett","Joe Burrow",10.5,4.26034086778019,0.679426769674518
+"full_qb_ridge","2026_17_WAS_JAX",2026,17,"2027-01-02","16:30","WAS","JAX","Jayden Daniels","Trevor Lawrence",6.5,6.3363725924816,0.71034854771571
+"full_qb_ridge","2026_17_KC_LAC",2026,17,"2027-01-02","20:00","KC","LAC","Patrick Mahomes","Justin Herbert",-7.5,-6.18856946615718,0.289286864908349
+"full_qb_ridge","2026_17_NO_ATL",2026,17,"2027-01-03","13:00","NO","ATL","Spencer Rattler","Daniel Jones",-2.5,-0.2112163786493,0.507582368630331
+"full_qb_ridge","2026_17_SEA_CAR",2026,17,"2027-01-03","13:00","SEA","CAR","Sam Darnold","Bryce Young",-3.5,-1.5800920751769,0.466389314028758
+"full_qb_ridge","2026_17_IND_CLE",2026,17,"2027-01-03","13:00","IND","CLE","Anthony Richardson","Shedeur Sanders",6.5,4.19137320377186,0.649024596051506
+"full_qb_ridge","2026_17_NYG_DAL",2026,17,"2027-01-03","13:00","NYG","DAL","J.J. McCarthy","Dak Prescott",3,2.68631529469372,0.593815626083075
+"full_qb_ridge","2026_17_BUF_MIA",2026,17,"2027-01-03","13:00","BUF","MIA","Josh Allen","Kyle McCord",-16.5,-9.91390137908816,0.222211865485204
+"full_qb_ridge","2026_17_MIN_NYJ",2026,17,"2027-01-03","13:00","MIN","NYJ","Kirk Cousins","Geno Smith",-3.5,2.30954737067466,0.605146521080259
+"full_qb_ridge","2026_17_LA_TB",2026,17,"2027-01-03","13:00","LA","TB","Matthew Stafford","Baker Mayfield",-3.5,-2.46857780423091,0.441867706856625
+"full_qb_ridge","2026_17_PIT_TEN",2026,17,"2027-01-03","13:00","PIT","TEN","Will Howard","Cam Ward",-2.5,5.36452205458253,0.685212320967532
+"full_qb_ridge","2026_17_LV_ARI",2026,17,"2027-01-03","16:05","LV","ARI","Fernando Mendoza","Kedon Slovis",-4.5,-1.32336485727107,0.450511127036552
+"full_qb_ridge","2026_17_DET_CHI",2026,17,"2027-01-03","16:25","DET","CHI","Jared Goff","Caleb Williams",6,1.77088609994012,0.53287443621513
+"full_qb_ridge","2026_17_PHI_SF",2026,17,"2027-01-03","16:25","PHI","SF","Joe Milton III","Brock Purdy",16.5,12.8071808913724,0.867923787772131
+"full_qb_ridge","2026_17_DEN_NE",2026,17,"2027-01-03","20:20","DEN","NE","Bo Nix","Tommy DeVito",-2.5,0.577714423778512,0.537251230819507
+"full_qb_ridge","2026_17_HOU_GB",2026,17,"2027-01-04","20:15","HOU","GB","C.J. Stroud","Jordan Love",3.5,5.82185483165194,0.677919878881188
